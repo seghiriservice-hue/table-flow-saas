@@ -26,3 +26,6 @@ See [docs/roadmap.md](docs/roadmap.md) for details on feature implementation pha
 
 ## 📄 License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Phase 2 Scaffold
+Project scaffolded with Next.js 15, React 19, Tailwind CSS, shadcn/ui, ESLint, Prettier, and Husky.
