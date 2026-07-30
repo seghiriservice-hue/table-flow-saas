@@ -7,6 +7,10 @@ import { headers } from 'next/headers';
 const repository = new TenantRepository();
 
 export class TenantService {
+  async findById(id: string): Promise<Tenant | null> {
+    return await tenantRepo.findById(id);
+  }
+
   /**
    * Cached during request lifecycle to prevent multiple DB queries per request.
    */
